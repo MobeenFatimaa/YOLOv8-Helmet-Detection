@@ -1,7 +1,7 @@
 # YOLOv8 Helmet Detection & Compliance System
 
 <div align="center">
-  
+
 ![Helmet Detection Output](./assets/helmet-detection-preview.png)
 
 **An End-to-End Computer Vision System for Motorcycle Helmet Detection and Safety Compliance**
@@ -9,7 +9,7 @@
 </div>
 
 ---
-![Video Inference Demo](./assets/video-inference-demo.gif)
+
 ## Overview
 
 YOLOv8 Helmet Detection & Compliance System is an end-to-end computer vision project designed to detect motorcycle riders and classify their helmet usage using deep learning and object detection techniques.
@@ -22,6 +22,24 @@ The project utilizes a custom-trained **YOLOv8 Nano (YOLOv8n)** model to identif
 The pipeline covers the complete machine learning workflow, including raw PASCAL VOC XML annotation processing, YOLO-format dataset conversion, model training, performance evaluation, and video-based inference.
 
 The system generates annotated video outputs with bounding boxes and classification labels to support automated helmet compliance monitoring.
+
+---
+
+## Visual Demos
+
+<div align="center">
+
+### Video Inference Demo
+
+![Video Inference Demo](./assets/video-inference-demo.gif)
+
+### Additional Detection Scenarios
+
+| Scenario 1 | Scenario 2 |
+|:---:|:---:|
+| ![Demo Video 2](./assets/demo-video2.gif) | ![Demo Video 3](./assets/demo-video3.gif) |
+
+</div>
 
 ---
 
@@ -44,6 +62,12 @@ The system generates annotated video outputs with bounding boxes and classificat
 ```text
 YOLOv8-Helmet-Detection/
 │
+├── assets/
+│   ├── demo-video2.gif
+│   ├── demo-video3.gif
+│   ├── helmet-detection-preview.png
+│   └── video-inference-demo.gif
+│
 ├── dataset/
 │   └── data.yaml
 │
@@ -60,16 +84,17 @@ YOLOv8-Helmet-Detection/
 └── README.md
 ```
 
-### Key Files
+### Key Files & Directories
 
 | File / Directory | Description |
 |---|---|
+| `assets/` | Sample detection image and video inference GIFs used in documentation |
 | `dataset/data.yaml` | Dataset configuration containing class names and dataset paths |
 | `best.pt` | Best-performing trained YOLOv8 model weights |
 | `convert_to_yolo.py` | Converts PASCAL VOC XML annotations into YOLO format |
 | `train.py` | Model training pipeline |
 | `detect.py` | Performs video inference and renders detection bounding boxes |
-| `requirements.txt` | Project dependencies |
+| `requirements.txt` | Project dependency specifications |
 | `README.md` | Project documentation |
 
 ---
@@ -243,9 +268,9 @@ See the [LICENSE](LICENSE) file for more information.
 
 <div align="center">
 
-**Developed by Mobeen Fatima**
+### Developed by Mobeen Fatima
 
-AI & Machine Learning | Deep Learning | Computer Vision
+**AI & Machine Learning | Deep Learning | Computer Vision**
 
 [GitHub](https://github.com/MobeenFatimaa) · [LinkedIn](https://www.linkedin.com/in/mobeen-fatima-599a35347/)
 
