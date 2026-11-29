@@ -1,18 +1,15 @@
 # YOLOv8 Helmet Detection & Compliance System
 
 <div align="center">
-
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-orange.svg)](https://github.com/ultralytics/ultralytics)
-[![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green.svg)](https://opencv.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+  
+![Helmet Detection Output](./assets/helmet-detection-preview.png)
 
 **An End-to-End Computer Vision System for Motorcycle Helmet Detection and Safety Compliance**
 
 </div>
 
 ---
-
+![Video Inference Demo](./assets/video-inference-demo.gif)
 ## Overview
 
 YOLOv8 Helmet Detection & Compliance System is an end-to-end computer vision project designed to detect motorcycle riders and classify their helmet usage using deep learning and object detection techniques.
